@@ -1,0 +1,780 @@
+2026-10-09 23:08:06 | INFO     | ============================================================
+2026-10-09 23:08:06 | INFO     | Binance Demo Trading - WebSocket Mode
+2026-10-09 23:08:06 | INFO     | ============================================================
+2026-10-09 23:08:06 | INFO     | Model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-09 23:08:06 | INFO     | Symbol: BTCUSDT
+2026-10-09 23:08:06 | INFO     | Interval: 5m
+2026-10-09 23:08:06 | INFO     | Mode: Demo Trading (Spot)
+2026-10-09 23:08:06 | INFO     | Data: WebSocket (Real-time)
+2026-10-09 23:08:06 | INFO     | REST API: https://demo-api.binance.com/api
+2026-10-09 23:08:06 | INFO     | WebSocket Stream: wss://demo-stream.binance.com/ws
+2026-10-09 23:08:06 | INFO     | ============================================================
+2026-10-09 23:08:06 | INFO     | ============================================================
+2026-10-09 23:08:06 | INFO     | Binance Demo Trader Initialized
+2026-10-09 23:08:06 | INFO     | ============================================================
+2026-10-09 23:08:06 | INFO     | Mode: Demo Trading (Spot)
+2026-10-09 23:08:06 | INFO     | API Endpoint: https://demo-api.binance.com/api
+2026-10-09 23:08:06 | INFO     | WS Endpoint: wss://demo-stream.binance.com/ws
+2026-10-09 23:08:06 | INFO     | Symbol: BTCUSDT
+2026-10-09 23:08:06 | INFO     | Interval: 5m
+2026-10-09 23:08:06 | INFO     | Max buy times: 30
+2026-10-09 23:08:06 | INFO     | Take profit: 2.0%
+2026-10-09 23:08:06 | INFO     | ✓ Demo Trading connection successful
+2026-10-09 23:08:06 | ERROR    | API connection failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2026-10-09 23:08:06 | ERROR    | Please check your Demo Trading API keys
+2026-10-09 23:08:06 | ERROR    | Get keys from: https://www.binance.com/en/support/faq/how-to-test-my-functions-on-binance-spot-test-network-ab78f9a1b8824cf0a106b4229c76496d
+2026-10-09 23:08:06 | ERROR    | Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2026-10-09 23:08:06 | ERROR    | Traceback (most recent call last):
+  File "/root/binance_dca_trading/scripts/5_demo_trading_ws.py", line 99, in main
+    trader = DemoTrader(api_key, api_secret, config)
+  File "/root/binance_dca_trading/src/demo_trader.py", line 87, in __init__
+    self._test_connection()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/root/binance_dca_trading/src/demo_trader.py", line 97, in _test_connection
+    account = self.client.get_account()
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 2261, in get_account
+    return self._get("account", True, data=params)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 205, in _get
+    return self._request_api("get", path, signed, version, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 139, in _request_api
+    return self._request(method, uri, signed, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 111, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+
+2026-10-09 23:14:10 | INFO     | ============================================================
+2026-10-09 23:14:10 | INFO     | Binance Demo Trading - WebSocket Mode
+2026-10-09 23:14:10 | INFO     | ============================================================
+2026-10-09 23:14:10 | INFO     | Model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-09 23:14:10 | INFO     | Symbol: BTCUSDT
+2026-10-09 23:14:10 | INFO     | Interval: 5m
+2026-10-09 23:14:10 | INFO     | Mode: Demo Trading (Spot)
+2026-10-09 23:14:10 | INFO     | Data: WebSocket (Real-time)
+2026-10-09 23:14:10 | INFO     | REST API: https://demo-api.binance.com/api
+2026-10-09 23:14:10 | INFO     | WebSocket Stream: wss://demo-stream.binance.com/ws
+2026-10-09 23:14:10 | INFO     | ============================================================
+2026-10-09 23:14:10 | INFO     | ============================================================
+2026-10-09 23:14:10 | INFO     | Binance Demo Trader Initialized
+2026-10-09 23:14:10 | INFO     | ============================================================
+2026-10-09 23:14:10 | INFO     | Mode: Demo Trading (Spot)
+2026-10-09 23:14:10 | INFO     | API Endpoint: https://demo-api.binance.com/api
+2026-10-09 23:14:10 | INFO     | WS Endpoint: wss://demo-stream.binance.com/ws
+2026-10-09 23:14:10 | INFO     | Symbol: BTCUSDT
+2026-10-09 23:14:10 | INFO     | Interval: 5m
+2026-10-09 23:14:10 | INFO     | Max buy times: 30
+2026-10-09 23:14:10 | INFO     | Take profit: 2.0%
+2026-10-09 23:14:10 | INFO     | ✓ Demo Trading connection successful
+2026-10-09 23:14:10 | ERROR    | API connection failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2026-10-09 23:14:10 | ERROR    | Please check your Demo Trading API keys
+2026-10-09 23:14:10 | ERROR    | Get keys from: https://www.binance.com/en/support/faq/how-to-test-my-functions-on-binance-spot-test-network-ab78f9a1b8824cf0a106b4229c76496d
+2026-10-09 23:14:10 | ERROR    | Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2026-10-09 23:14:10 | ERROR    | Traceback (most recent call last):
+  File "/root/binance_dca_trading/scripts/5_demo_trading_ws.py", line 99, in main
+    trader = DemoTrader(api_key, api_secret, config)
+  File "/root/binance_dca_trading/src/demo_trader.py", line 87, in __init__
+    self._test_connection()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/root/binance_dca_trading/src/demo_trader.py", line 97, in _test_connection
+    account = self.client.get_account()
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 2261, in get_account
+    return self._get("account", True, data=params)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 205, in _get
+    return self._request_api("get", path, signed, version, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 139, in _request_api
+    return self._request(method, uri, signed, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 111, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+
+2026-10-09 23:24:45 | INFO     | ============================================================
+2026-10-09 23:24:45 | INFO     | Binance Demo Trading - WebSocket Mode
+2026-10-09 23:24:45 | INFO     | ============================================================
+2026-10-09 23:24:45 | INFO     | Model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-09 23:24:45 | INFO     | Symbol: BTCUSDT
+2026-10-09 23:24:45 | INFO     | Interval: 5m
+2026-10-09 23:24:45 | INFO     | Mode: Demo Trading (Spot)
+2026-10-09 23:24:45 | INFO     | Data: WebSocket (Real-time)
+2026-10-09 23:24:45 | INFO     | REST API: https://demo-api.binance.com/api
+2026-10-09 23:24:45 | INFO     | WebSocket Stream: wss://demo-stream.binance.com/ws
+2026-10-09 23:24:45 | INFO     | ============================================================
+2026-10-09 23:24:46 | INFO     | ============================================================
+2026-10-09 23:24:46 | INFO     | Binance Demo Trader Initialized
+2026-10-09 23:24:46 | INFO     | ============================================================
+2026-10-09 23:24:46 | INFO     | Mode: Demo Trading (Spot)
+2026-10-09 23:24:46 | INFO     | API Endpoint: https://demo-api.binance.com/api
+2026-10-09 23:24:46 | INFO     | WS Endpoint: wss://demo-stream.binance.com/ws
+2026-10-09 23:24:46 | INFO     | Symbol: BTCUSDT
+2026-10-09 23:24:46 | INFO     | Interval: 5m
+2026-10-09 23:24:46 | INFO     | Max buy times: 30
+2026-10-09 23:24:46 | INFO     | Take profit: 2.0%
+2026-10-09 23:24:46 | INFO     | ✓ Demo Trading connection successful
+2026-10-09 23:24:46 | ERROR    | API connection failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2026-10-09 23:24:46 | ERROR    | Please check your Demo Trading API keys
+2026-10-09 23:24:46 | ERROR    | Get keys from: https://www.binance.com/en/support/faq/how-to-test-my-functions-on-binance-spot-test-network-ab78f9a1b8824cf0a106b4229c76496d
+2026-10-09 23:24:46 | ERROR    | Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2026-10-09 23:24:46 | ERROR    | Traceback (most recent call last):
+  File "/root/binance_dca_trading/scripts/5_demo_trading_ws.py", line 99, in main
+    trader = DemoTrader(api_key, api_secret, config)
+  File "/root/binance_dca_trading/src/demo_trader.py", line 87, in __init__
+    self._test_connection()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/root/binance_dca_trading/src/demo_trader.py", line 97, in _test_connection
+    account = self.client.get_account()
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 2261, in get_account
+    return self._get("account", True, data=params)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 205, in _get
+    return self._request_api("get", path, signed, version, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 139, in _request_api
+    return self._request(method, uri, signed, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 111, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+
+2026-10-09 23:46:16 | INFO     | ============================================================
+2026-10-09 23:46:16 | INFO     | Binance Demo Trading - WebSocket Mode
+2026-10-09 23:46:16 | INFO     | ============================================================
+2026-10-09 23:46:16 | INFO     | Model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-09 23:46:16 | INFO     | Symbol: BTCUSDT
+2026-10-09 23:46:16 | INFO     | Interval: 5m
+2026-10-09 23:46:16 | INFO     | Mode: Demo Trading (Spot)
+2026-10-09 23:46:16 | INFO     | Data: WebSocket (Real-time)
+2026-10-09 23:46:16 | INFO     | REST API: https://demo-api.binance.com/api
+2026-10-09 23:46:16 | INFO     | WebSocket Stream: wss://demo-stream.binance.com/ws
+2026-10-09 23:46:16 | INFO     | ============================================================
+2026-10-09 23:46:16 | INFO     | ============================================================
+2026-10-09 23:46:16 | INFO     | Binance Demo Trader Initialized
+2026-10-09 23:46:16 | INFO     | ============================================================
+2026-10-09 23:46:16 | INFO     | Mode: Demo Trading (Spot)
+2026-10-09 23:46:16 | INFO     | API Endpoint: https://demo-api.binance.com/api
+2026-10-09 23:46:16 | INFO     | WS Endpoint: wss://demo-stream.binance.com/ws
+2026-10-09 23:46:16 | INFO     | Symbol: BTCUSDT
+2026-10-09 23:46:16 | INFO     | Interval: 5m
+2026-10-09 23:46:16 | INFO     | Max buy times: 30
+2026-10-09 23:46:16 | INFO     | Take profit: 2.0%
+2026-10-09 23:46:16 | INFO     | ✓ Demo Trading connection successful
+2026-10-09 23:46:17 | ERROR    | API connection failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2026-10-09 23:46:17 | ERROR    | Please check your Demo Trading API keys
+2026-10-09 23:46:17 | ERROR    | Get keys from: https://www.binance.com/en/support/faq/how-to-test-my-functions-on-binance-spot-test-network-ab78f9a1b8824cf0a106b4229c76496d
+2026-10-09 23:46:17 | ERROR    | Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2026-10-09 23:46:17 | ERROR    | Traceback (most recent call last):
+  File "/root/binance_dca_trading/scripts/5_demo_trading_ws.py", line 99, in main
+    trader = DemoTrader(api_key, api_secret, config)
+  File "/root/binance_dca_trading/src/demo_trader.py", line 87, in __init__
+    self._test_connection()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/root/binance_dca_trading/src/demo_trader.py", line 97, in _test_connection
+    account = self.client.get_account()
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 2261, in get_account
+    return self._get("account", True, data=params)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 205, in _get
+    return self._request_api("get", path, signed, version, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 139, in _request_api
+    return self._request(method, uri, signed, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 111, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/.venv/lib/python3.13/site-packages/binance/client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+
+2026-10-09 23:50:06 | INFO     | ============================================================
+2026-10-09 23:50:06 | INFO     | Binance Demo Trading - WebSocket Mode
+2026-10-09 23:50:06 | INFO     | ============================================================
+2026-10-09 23:50:06 | INFO     | Model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-09 23:50:06 | INFO     | Symbol: BTCUSDT
+2026-10-09 23:50:06 | INFO     | Interval: 5m
+2026-10-09 23:50:06 | INFO     | Mode: Demo Trading (Spot)
+2026-10-09 23:50:06 | INFO     | Data: WebSocket (Real-time)
+2026-10-09 23:50:06 | INFO     | REST API: https://demo-api.binance.com/api
+2026-10-09 23:50:06 | INFO     | WebSocket Stream: wss://demo-stream.binance.com/ws
+2026-10-09 23:50:06 | INFO     | ============================================================
+2026-10-09 23:50:06 | INFO     | ============================================================
+2026-10-09 23:50:06 | INFO     | Binance Demo Trader Initialized
+2026-10-09 23:50:06 | INFO     | ============================================================
+2026-10-09 23:50:06 | INFO     | Mode: Demo Trading (Spot)
+2026-10-09 23:50:06 | INFO     | API Endpoint: https://demo-api.binance.com/api
+2026-10-09 23:50:06 | INFO     | WS Endpoint: wss://demo-stream.binance.com/ws
+2026-10-09 23:50:06 | INFO     | Symbol: BTCUSDT
+2026-10-09 23:50:06 | INFO     | Interval: 5m
+2026-10-09 23:50:06 | INFO     | Max buy times: 30
+2026-10-09 23:50:06 | INFO     | Take profit: 2.0%
+2026-10-09 23:50:07 | INFO     | ✓ Demo Trading connection successful
+2026-10-09 23:50:07 | INFO     | ✓ Account retrieved
+2026-10-09 23:50:07 | INFO     | USDT Balance: 5,000.00
+2026-10-09 23:50:07 | INFO     | Initializing feature engineering...
+2026-10-09 23:50:07 | INFO     | ✓ Feature engineering initialized
+2026-10-09 23:50:07 | ERROR    | Error: No module named 'model'
+2026-10-09 23:50:07 | ERROR    | Traceback (most recent call last):
+  File "/root/binance_dca_trading/scripts/5_demo_trading_ws.py", line 105, in main
+    trader.load_model(args.model_file)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/src/demo_trader.py", line 381, in load_model
+    from model import TradingModel
+ModuleNotFoundError: No module named 'model'
+
+2026-10-10 00:01:49 | INFO     | ============================================================
+2026-10-10 00:01:49 | INFO     | Binance Demo Trading - WebSocket Mode
+2026-10-10 00:01:49 | INFO     | ============================================================
+2026-10-10 00:01:49 | INFO     | Model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:01:49 | INFO     | Symbol: BTCUSDT
+2026-10-10 00:01:49 | INFO     | Interval: 5m
+2026-10-10 00:01:49 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 00:01:49 | INFO     | Data: WebSocket (Real-time)
+2026-10-10 00:01:49 | INFO     | REST API: https://demo-api.binance.com/api
+2026-10-10 00:01:49 | INFO     | WebSocket Stream: wss://demo-stream.binance.com/ws
+2026-10-10 00:01:49 | INFO     | ============================================================
+2026-10-10 00:01:49 | INFO     | ============================================================
+2026-10-10 00:01:49 | INFO     | Binance Demo Trader Initialized
+2026-10-10 00:01:49 | INFO     | ============================================================
+2026-10-10 00:01:49 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 00:01:49 | INFO     | API Endpoint: https://demo-api.binance.com/api
+2026-10-10 00:01:49 | INFO     | WS Endpoint: wss://demo-stream.binance.com/ws
+2026-10-10 00:01:49 | INFO     | Symbol: BTCUSDT
+2026-10-10 00:01:49 | INFO     | Interval: 5m
+2026-10-10 00:01:49 | INFO     | Max buy times: 30
+2026-10-10 00:01:49 | INFO     | Take profit: 2.0%
+2026-10-10 00:01:50 | INFO     | ✓ Demo Trading connection successful
+2026-10-10 00:01:50 | INFO     | ✓ Account retrieved
+2026-10-10 00:01:50 | INFO     | USDT Balance: 5,000.00
+2026-10-10 00:01:50 | INFO     | Initializing feature engineering...
+2026-10-10 00:01:50 | INFO     | ✓ Feature engineering initialized
+2026-10-10 00:01:50 | ERROR    | Error: No module named 'model'
+2026-10-10 00:01:50 | ERROR    | Traceback (most recent call last):
+  File "/root/binance_dca_trading/scripts/5_demo_trading_ws.py", line 105, in main
+    trader.load_model(args.model_file)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/root/binance_dca_trading/src/demo_trader.py", line 381, in load_model
+    from model import TradingModel
+ModuleNotFoundError: No module named 'model'
+
+2026-10-10 00:07:38 | INFO     | ============================================================
+2026-10-10 00:07:38 | INFO     | Binance Demo Trading - WebSocket Mode
+2026-10-10 00:07:38 | INFO     | ============================================================
+2026-10-10 00:07:38 | INFO     | Model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:07:38 | INFO     | Symbol: BTCUSDT
+2026-10-10 00:07:38 | INFO     | Interval: 5m
+2026-10-10 00:07:38 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 00:07:38 | INFO     | Data: WebSocket (Real-time)
+2026-10-10 00:07:38 | INFO     | REST API: https://demo-api.binance.com/api
+2026-10-10 00:07:38 | INFO     | WebSocket Stream: wss://demo-stream.binance.com/ws
+2026-10-10 00:07:38 | INFO     | ============================================================
+2026-10-10 00:07:38 | INFO     | ============================================================
+2026-10-10 00:07:38 | INFO     | Binance Demo Trader Initialized
+2026-10-10 00:07:38 | INFO     | ============================================================
+2026-10-10 00:07:38 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 00:07:38 | INFO     | API Endpoint: https://demo-api.binance.com/api
+2026-10-10 00:07:38 | INFO     | WS Endpoint: wss://demo-stream.binance.com/ws
+2026-10-10 00:07:38 | INFO     | Symbol: BTCUSDT
+2026-10-10 00:07:38 | INFO     | Interval: 5m
+2026-10-10 00:07:38 | INFO     | Max buy times: 30
+2026-10-10 00:07:38 | INFO     | Take profit: 2.0%
+2026-10-10 00:07:38 | INFO     | ✓ Demo Trading connection successful
+2026-10-10 00:07:38 | INFO     | ✓ Account retrieved
+2026-10-10 00:07:38 | INFO     | USDT Balance: 5,000.00
+2026-10-10 00:07:39 | INFO     | Initializing feature engineering...
+2026-10-10 00:07:39 | INFO     | ✓ Feature engineering initialized
+2026-10-10 00:07:39 | INFO     | Loading model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:07:39 | INFO     | 
+模型已加载: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:07:39 | INFO     | 模型元数据: {'train_date': '2026-10-09 11:45:47', 'data_file': 'data/raw/BTCUSDT_5m_main.csv', 'data_shape': (709455, 112), 'train_size': 496521, 'val_size': 70931, 'test_size': 141864, 'accuracy': 0.9641276151807365, 'feature_count': 103, 'config': {'data': {'symbol': 'BTCUSDT', 'interval': '5m', 'start_date': '2020-01-01', 'end_date': None, 'lookback_days': 365}, 'label': {'threshold_small': 0.005, 'threshold_target': 0.02, 'lookforward_periods': 15, 'use_max_return': True}, 'feature': {'kdj_n': 9, 'kdj_m1': 3, 'kdj_m2': 3, 'ma_periods': [14, 30, 90], 'macd_fast': 12, 'macd_slow': 26, 'macd_signal': 9, 'stochrsi_period': 14, 'stochrsi_smooth_k': 3, 'stochrsi_smooth_d': 3}, 'model': {'type': 'lightgbm', 'params': {'objective': 'multiclass', 'num_class': 3, 'metric': 'multi_logloss', 'boosting_type': 'gbdt', 'num_leaves': 50, 'learning_rate': 0.03, 'feature_fraction': 0.8, 'bagging_fraction': 0.8, 'bagging_freq': 5, 'max_depth': 9, 'min_child_samples': 20, 'reg_alpha': 0.1, 'reg_lambda': 0.1, 'verbose': -1, 'random_state': 42}, 'num_boost_round': 2000, 'early_stopping_rounds': 50, 'train_ratio': 0.7, 'val_ratio': 0.1, 'test_ratio': 0.2}, 'dca_trading': {'initial_capital': 5000, 'fee_rate': 0.001, 'max_buy_times': 30, 'first_buy_amount': 100, 'add_position_amount': 150, 'prob_threshold': 0.8, 'min_price_drop': 0.03, 'allow_profit_buy': False, 'take_profit_pct': 0.02, 'sell_all_positions': True, 'max_position_ratio': 0.95, 'reserve_ratio': 0.05, 'max_drawdown_alert': -0.3}, 'backtest': {'start_date': None, 'end_date': None, 'days': None, 'save_trades': True, 'save_plot': True, 'plot_format': 'png'}, 'live_trading': {'enabled': True, 'test_mode': False, 'symbol': 'BTCUSDT', 'interval': '5m', 'update_interval': 60, 'data_refresh_interval': 300, 'model_path': 'data/models/trading_model.pkl', 'max_daily_trades': 999, 'min_order_amount': 50, 'enable_notifications': False, 'notification_type': 'console'}, 'logging': {'level': 'INFO', 'format': '[{time:YYYY-MM-DD HH:mm:ss}] {level} | {message}', 'data_download_log': 'logs/data_download.log', 'training_log': 'logs/training.log', 'backtest_log': 'logs/backtest_dca.log', 'trading_log': 'logs/trading_dca.log', 'rotation': '10 MB', 'retention': '3 days'}, 'paths': {'raw_data_dir': 'data/raw', 'processed_data_dir': 'data/processed', 'models_dir': 'data/models', 'logs_dir': 'logs', 'raw_data_template': '{symbol}_{interval}_{start_date}_{end_date}.csv', 'processed_data_template': '{symbol}_{interval}_processed.csv', 'model_template': '{symbol}_{interval}_model_{timestamp}.pkl'}}}
+2026-10-10 00:07:39 | INFO     | ✓ Model loaded
+2026-10-10 00:07:39 | INFO     | 
+============================================================
+2026-10-10 00:07:39 | INFO     | Demo Trading Started
+2026-10-10 00:07:39 | INFO     | ============================================================
+2026-10-10 00:07:39 | INFO     | Mode: Real-time WebSocket (Low Latency)
+2026-10-10 00:07:39 | INFO     | Press Ctrl+C to stop
+2026-10-10 00:07:39 | INFO     | ============================================================
+
+2026-10-10 00:07:39 | INFO     | Starting WebSocket...
+2026-10-10 00:07:39 | INFO     | WebSocket initialized: btcusdt 5m
+2026-10-10 00:07:39 | INFO     | Mode: Spot Testnet
+2026-10-10 00:07:39 | INFO     | URL: wss://demo-stream.binance.com/ws/btcusdt@kline_5m
+2026-10-10 00:07:39 | INFO     | WebSocket started
+2026-10-10 00:07:39 | INFO     | ✓ WebSocket started
+2026-10-10 00:07:39 | INFO     |   Listening to BTCUSDT@kline_5m
+2026-10-10 00:07:39 | INFO     |   WebSocket: wss://testnet.binance.vision/ws
+2026-10-10 00:07:39 | INFO     | WebSocket connected: btcusdt@kline_5m
+2026-10-10 00:09:58 | INFO     | 
+============================================================
+2026-10-10 00:09:58 | INFO     | Kline Closed: 2026-10-10 00:05:00
+2026-10-10 00:09:58 | INFO     | OHLCV: 82842.72 / 82930.01 / 82842.71 / 82882.00 / 46.90
+2026-10-10 00:09:58 | INFO     | Buffering data... 1/100
+2026-10-10 00:09:58 | INFO     | Kline closed: 2026-10-10 00:05:00 | O:82842.72 H:82930.01 L:82842.71 C:82882.00
+2026-10-10 00:14:58 | INFO     | 
+============================================================
+2026-10-10 00:14:58 | INFO     | Kline Closed: 2026-10-10 00:10:00
+2026-10-10 00:14:58 | INFO     | OHLCV: 82878.91 / 82970.01 / 82850.00 / 82934.01 / 29.84
+2026-10-10 00:14:58 | INFO     | Buffering data... 2/100
+2026-10-10 00:14:58 | INFO     | Kline closed: 2026-10-10 00:10:00 | O:82878.91 H:82970.01 L:82850.00 C:82934.01
+2026-10-10 00:17:43 | INFO     | 
+Received stop signal
+2026-10-10 00:17:43 | INFO     | Stopping trader...
+2026-10-10 00:17:43 | INFO     | Stopping WebSocket...
+2026-10-10 00:17:48 | INFO     | WebSocket stopped
+2026-10-10 00:17:48 | INFO     | ✓ Trader stopped
+2026-10-10 00:19:31 | INFO     | ============================================================
+2026-10-10 00:19:31 | INFO     | Binance Demo Trading - WebSocket Mode
+2026-10-10 00:19:31 | INFO     | ============================================================
+2026-10-10 00:19:31 | INFO     | Model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:19:31 | INFO     | Symbol: BTCUSDT
+2026-10-10 00:19:31 | INFO     | Interval: 5m
+2026-10-10 00:19:31 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 00:19:31 | INFO     | Data: WebSocket (Real-time)
+2026-10-10 00:19:31 | INFO     | REST API: https://demo-api.binance.com/api
+2026-10-10 00:19:31 | INFO     | WebSocket Stream: wss://demo-stream.binance.com/ws
+2026-10-10 00:19:31 | INFO     | ============================================================
+2026-10-10 00:19:31 | INFO     | ============================================================
+2026-10-10 00:19:31 | INFO     | Binance Demo Trader Initialized
+2026-10-10 00:19:31 | INFO     | ============================================================
+2026-10-10 00:19:31 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 00:19:31 | INFO     | API Endpoint: https://demo-api.binance.com/api
+2026-10-10 00:19:31 | INFO     | WS Endpoint: wss://demo-stream.binance.com/ws
+2026-10-10 00:19:31 | INFO     | Symbol: BTCUSDT
+2026-10-10 00:19:31 | INFO     | Interval: 5m
+2026-10-10 00:19:31 | INFO     | Max buy times: 30
+2026-10-10 00:19:31 | INFO     | Take profit: 2.0%
+2026-10-10 00:19:32 | INFO     | ✓ Demo Trading connection successful
+2026-10-10 00:19:32 | INFO     | ✓ Account retrieved
+2026-10-10 00:19:32 | INFO     | USDT Balance: 5,000.00
+2026-10-10 00:19:32 | INFO     | Initializing feature engineering...
+2026-10-10 00:19:32 | INFO     | ✓ Feature engineering initialized
+2026-10-10 00:19:32 | INFO     | Loading model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:19:32 | INFO     | 
+模型已加载: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:19:32 | INFO     | 模型元数据: {'train_date': '2026-10-09 11:45:47', 'data_file': 'data/raw/BTCUSDT_5m_main.csv', 'data_shape': (709455, 112), 'train_size': 496521, 'val_size': 70931, 'test_size': 141864, 'accuracy': 0.9641276151807365, 'feature_count': 103, 'config': {'data': {'symbol': 'BTCUSDT', 'interval': '5m', 'start_date': '2020-01-01', 'end_date': None, 'lookback_days': 365}, 'label': {'threshold_small': 0.005, 'threshold_target': 0.02, 'lookforward_periods': 15, 'use_max_return': True}, 'feature': {'kdj_n': 9, 'kdj_m1': 3, 'kdj_m2': 3, 'ma_periods': [14, 30, 90], 'macd_fast': 12, 'macd_slow': 26, 'macd_signal': 9, 'stochrsi_period': 14, 'stochrsi_smooth_k': 3, 'stochrsi_smooth_d': 3}, 'model': {'type': 'lightgbm', 'params': {'objective': 'multiclass', 'num_class': 3, 'metric': 'multi_logloss', 'boosting_type': 'gbdt', 'num_leaves': 50, 'learning_rate': 0.03, 'feature_fraction': 0.8, 'bagging_fraction': 0.8, 'bagging_freq': 5, 'max_depth': 9, 'min_child_samples': 20, 'reg_alpha': 0.1, 'reg_lambda': 0.1, 'verbose': -1, 'random_state': 42}, 'num_boost_round': 2000, 'early_stopping_rounds': 50, 'train_ratio': 0.7, 'val_ratio': 0.1, 'test_ratio': 0.2}, 'dca_trading': {'initial_capital': 5000, 'fee_rate': 0.001, 'max_buy_times': 30, 'first_buy_amount': 100, 'add_position_amount': 150, 'prob_threshold': 0.8, 'min_price_drop': 0.03, 'allow_profit_buy': False, 'take_profit_pct': 0.02, 'sell_all_positions': True, 'max_position_ratio': 0.95, 'reserve_ratio': 0.05, 'max_drawdown_alert': -0.3}, 'backtest': {'start_date': None, 'end_date': None, 'days': None, 'save_trades': True, 'save_plot': True, 'plot_format': 'png'}, 'live_trading': {'enabled': True, 'test_mode': False, 'symbol': 'BTCUSDT', 'interval': '5m', 'update_interval': 60, 'data_refresh_interval': 300, 'model_path': 'data/models/trading_model.pkl', 'max_daily_trades': 999, 'min_order_amount': 50, 'enable_notifications': False, 'notification_type': 'console'}, 'logging': {'level': 'INFO', 'format': '[{time:YYYY-MM-DD HH:mm:ss}] {level} | {message}', 'data_download_log': 'logs/data_download.log', 'training_log': 'logs/training.log', 'backtest_log': 'logs/backtest_dca.log', 'trading_log': 'logs/trading_dca.log', 'rotation': '10 MB', 'retention': '3 days'}, 'paths': {'raw_data_dir': 'data/raw', 'processed_data_dir': 'data/processed', 'models_dir': 'data/models', 'logs_dir': 'logs', 'raw_data_template': '{symbol}_{interval}_{start_date}_{end_date}.csv', 'processed_data_template': '{symbol}_{interval}_processed.csv', 'model_template': '{symbol}_{interval}_model_{timestamp}.pkl'}}}
+2026-10-10 00:19:32 | INFO     | ✓ Model loaded
+2026-10-10 00:19:32 | INFO     | 
+============================================================
+2026-10-10 00:19:32 | INFO     | Demo Trading Started
+2026-10-10 00:19:32 | INFO     | ============================================================
+2026-10-10 00:19:32 | INFO     | Mode: Real-time WebSocket (Low Latency)
+2026-10-10 00:19:32 | INFO     | Press Ctrl+C to stop
+2026-10-10 00:19:32 | INFO     | ============================================================
+
+2026-10-10 00:19:32 | INFO     | Starting WebSocket...
+2026-10-10 00:19:32 | INFO     | WebSocket initialized: btcusdt 5m
+2026-10-10 00:19:32 | INFO     | Mode: Spot Testnet
+2026-10-10 00:19:32 | INFO     | URL: wss://demo-stream.binance.com/ws/btcusdt@kline_5m
+2026-10-10 00:19:32 | INFO     | WebSocket started
+2026-10-10 00:19:32 | INFO     | ✓ WebSocket started
+2026-10-10 00:19:32 | INFO     |   Listening to BTCUSDT@kline_5m
+2026-10-10 00:19:32 | INFO     |   WebSocket: wss://demo-stream.binance.com/ws
+2026-10-10 00:19:33 | INFO     | WebSocket connected: btcusdt@kline_5m
+2026-10-10 00:19:58 | INFO     | 
+============================================================
+2026-10-10 00:19:58 | INFO     | Kline Closed: 2026-10-10 00:15:00
+2026-10-10 00:19:58 | INFO     | OHLCV: 82934.00 / 83016.00 / 82894.19 / 82894.19 / 46.40
+2026-10-10 00:19:58 | INFO     | Buffering data... 1/100
+2026-10-10 00:19:58 | INFO     | Kline closed: 2026-10-10 00:15:00 | O:82934.00 H:83016.00 L:82894.19 C:82894.19
+2026-10-10 00:20:50 | INFO     | 
+Received stop signal
+2026-10-10 00:20:50 | INFO     | Stopping trader...
+2026-10-10 00:20:50 | INFO     | Stopping WebSocket...
+2026-10-10 00:20:55 | INFO     | WebSocket stopped
+2026-10-10 00:20:55 | INFO     | ✓ Trader stopped
+2026-10-10 00:22:10 | INFO     | ============================================================
+2026-10-10 00:22:10 | INFO     | Binance Demo Trading - WebSocket Mode
+2026-10-10 00:22:10 | INFO     | ============================================================
+2026-10-10 00:22:10 | INFO     | Model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:22:10 | INFO     | Symbol: DOGEUSDT
+2026-10-10 00:22:10 | INFO     | Interval: 5m
+2026-10-10 00:22:10 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 00:22:10 | INFO     | Data: WebSocket (Real-time)
+2026-10-10 00:22:10 | INFO     | REST API: https://demo-api.binance.com/api
+2026-10-10 00:22:10 | INFO     | WebSocket Stream: wss://demo-stream.binance.com/ws
+2026-10-10 00:22:10 | INFO     | ============================================================
+2026-10-10 00:22:10 | INFO     | ============================================================
+2026-10-10 00:22:10 | INFO     | Binance Demo Trader Initialized
+2026-10-10 00:22:10 | INFO     | ============================================================
+2026-10-10 00:22:10 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 00:22:10 | INFO     | API Endpoint: https://demo-api.binance.com/api
+2026-10-10 00:22:10 | INFO     | WS Endpoint: wss://demo-stream.binance.com/ws
+2026-10-10 00:22:10 | INFO     | Symbol: DOGEUSDT
+2026-10-10 00:22:10 | INFO     | Interval: 5m
+2026-10-10 00:22:10 | INFO     | Max buy times: 30
+2026-10-10 00:22:10 | INFO     | Take profit: 2.0%
+2026-10-10 00:22:11 | INFO     | ✓ Demo Trading connection successful
+2026-10-10 00:22:11 | INFO     | ✓ Account retrieved
+2026-10-10 00:22:11 | INFO     | USDT Balance: 5,000.00
+2026-10-10 00:22:11 | INFO     | Initializing feature engineering...
+2026-10-10 00:22:11 | INFO     | ✓ Feature engineering initialized
+2026-10-10 00:22:11 | INFO     | Loading model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:22:11 | INFO     | 
+模型已加载: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:22:11 | INFO     | 模型元数据: {'train_date': '2026-10-09 11:45:47', 'data_file': 'data/raw/BTCUSDT_5m_main.csv', 'data_shape': (709455, 112), 'train_size': 496521, 'val_size': 70931, 'test_size': 141864, 'accuracy': 0.9641276151807365, 'feature_count': 103, 'config': {'data': {'symbol': 'BTCUSDT', 'interval': '5m', 'start_date': '2020-01-01', 'end_date': None, 'lookback_days': 365}, 'label': {'threshold_small': 0.005, 'threshold_target': 0.02, 'lookforward_periods': 15, 'use_max_return': True}, 'feature': {'kdj_n': 9, 'kdj_m1': 3, 'kdj_m2': 3, 'ma_periods': [14, 30, 90], 'macd_fast': 12, 'macd_slow': 26, 'macd_signal': 9, 'stochrsi_period': 14, 'stochrsi_smooth_k': 3, 'stochrsi_smooth_d': 3}, 'model': {'type': 'lightgbm', 'params': {'objective': 'multiclass', 'num_class': 3, 'metric': 'multi_logloss', 'boosting_type': 'gbdt', 'num_leaves': 50, 'learning_rate': 0.03, 'feature_fraction': 0.8, 'bagging_fraction': 0.8, 'bagging_freq': 5, 'max_depth': 9, 'min_child_samples': 20, 'reg_alpha': 0.1, 'reg_lambda': 0.1, 'verbose': -1, 'random_state': 42}, 'num_boost_round': 2000, 'early_stopping_rounds': 50, 'train_ratio': 0.7, 'val_ratio': 0.1, 'test_ratio': 0.2}, 'dca_trading': {'initial_capital': 5000, 'fee_rate': 0.001, 'max_buy_times': 30, 'first_buy_amount': 100, 'add_position_amount': 150, 'prob_threshold': 0.8, 'min_price_drop': 0.03, 'allow_profit_buy': False, 'take_profit_pct': 0.02, 'sell_all_positions': True, 'max_position_ratio': 0.95, 'reserve_ratio': 0.05, 'max_drawdown_alert': -0.3}, 'backtest': {'start_date': None, 'end_date': None, 'days': None, 'save_trades': True, 'save_plot': True, 'plot_format': 'png'}, 'live_trading': {'enabled': True, 'test_mode': False, 'symbol': 'BTCUSDT', 'interval': '5m', 'update_interval': 60, 'data_refresh_interval': 300, 'model_path': 'data/models/trading_model.pkl', 'max_daily_trades': 999, 'min_order_amount': 50, 'enable_notifications': False, 'notification_type': 'console'}, 'logging': {'level': 'INFO', 'format': '[{time:YYYY-MM-DD HH:mm:ss}] {level} | {message}', 'data_download_log': 'logs/data_download.log', 'training_log': 'logs/training.log', 'backtest_log': 'logs/backtest_dca.log', 'trading_log': 'logs/trading_dca.log', 'rotation': '10 MB', 'retention': '3 days'}, 'paths': {'raw_data_dir': 'data/raw', 'processed_data_dir': 'data/processed', 'models_dir': 'data/models', 'logs_dir': 'logs', 'raw_data_template': '{symbol}_{interval}_{start_date}_{end_date}.csv', 'processed_data_template': '{symbol}_{interval}_processed.csv', 'model_template': '{symbol}_{interval}_model_{timestamp}.pkl'}}}
+2026-10-10 00:22:11 | INFO     | ✓ Model loaded
+2026-10-10 00:22:11 | INFO     | 
+============================================================
+2026-10-10 00:22:11 | INFO     | Demo Trading Started
+2026-10-10 00:22:11 | INFO     | ============================================================
+2026-10-10 00:22:11 | INFO     | Mode: Real-time WebSocket (Low Latency)
+2026-10-10 00:22:11 | INFO     | Press Ctrl+C to stop
+2026-10-10 00:22:11 | INFO     | ============================================================
+
+2026-10-10 00:22:11 | INFO     | Starting WebSocket...
+2026-10-10 00:22:11 | INFO     | WebSocket initialized: dogeusdt 5m
+2026-10-10 00:22:11 | INFO     | Mode: Spot Testnet
+2026-10-10 00:22:11 | INFO     | URL: wss://demo-stream.binance.com/ws/dogeusdt@kline_5m
+2026-10-10 00:22:11 | INFO     | WebSocket started
+2026-10-10 00:22:11 | INFO     | ✓ WebSocket started
+2026-10-10 00:22:11 | INFO     |   Listening to DOGEUSDT@kline_5m
+2026-10-10 00:22:11 | INFO     |   WebSocket: wss://demo-stream.binance.com/ws
+2026-10-10 00:22:12 | INFO     | WebSocket connected: dogeusdt@kline_5m
+2026-10-10 00:24:58 | INFO     | 
+============================================================
+2026-10-10 00:24:58 | INFO     | Kline Closed: 2026-10-10 00:20:00
+2026-10-10 00:24:58 | INFO     | OHLCV: 0.08 / 0.08 / 0.08 / 0.08 / 847830.00
+2026-10-10 00:24:58 | INFO     | Buffering data... 1/100
+2026-10-10 00:24:58 | INFO     | Kline closed: 2026-10-10 00:20:00 | O:0.08 H:0.08 L:0.08 C:0.08
+2026-10-10 00:29:55 | INFO     | 
+Received stop signal
+2026-10-10 00:29:55 | INFO     | Stopping trader...
+2026-10-10 00:29:55 | INFO     | Stopping WebSocket...
+2026-10-10 00:30:00 | INFO     | WebSocket stopped
+2026-10-10 00:30:00 | INFO     | ✓ Trader stopped
+2026-10-10 00:53:22 | INFO     | ============================================================
+2026-10-10 00:53:22 | INFO     | Binance Demo Trading - WebSocket Mode
+2026-10-10 00:53:22 | INFO     | ============================================================
+2026-10-10 00:53:22 | INFO     | Model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:53:22 | INFO     | Symbol: DOGEUSDT
+2026-10-10 00:53:22 | INFO     | Interval: 5m
+2026-10-10 00:53:22 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 00:53:22 | INFO     | Data: WebSocket (Real-time)
+2026-10-10 00:53:22 | INFO     | REST API: https://demo-api.binance.com/api
+2026-10-10 00:53:22 | INFO     | WebSocket Stream: wss://demo-stream.binance.com/ws
+2026-10-10 00:53:22 | INFO     | ============================================================
+2026-10-10 00:53:23 | INFO     | ============================================================
+2026-10-10 00:53:23 | INFO     | Binance Demo Trader Initialized
+2026-10-10 00:53:23 | INFO     | ============================================================
+2026-10-10 00:53:23 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 00:53:23 | INFO     | API Endpoint: https://demo-api.binance.com/api
+2026-10-10 00:53:23 | INFO     | WS Endpoint: wss://demo-stream.binance.com/ws
+2026-10-10 00:53:23 | INFO     | Symbol: DOGEUSDT
+2026-10-10 00:53:23 | INFO     | Interval: 5m
+2026-10-10 00:53:23 | INFO     | Max buy times: 30
+2026-10-10 00:53:23 | INFO     | Take profit: 2.0%
+2026-10-10 00:53:23 | INFO     | ✓ Demo Trading connection successful
+2026-10-10 00:53:23 | INFO     | ✓ Account retrieved
+2026-10-10 00:53:23 | INFO     | USDT Balance: 5,000.00
+2026-10-10 00:53:23 | INFO     | Initializing feature engineering...
+2026-10-10 00:53:23 | INFO     | ✓ Feature engineering initialized
+2026-10-10 00:53:23 | INFO     | Loading model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:53:24 | INFO     | 
+模型已加载: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 00:53:24 | INFO     | 模型元数据: {'train_date': '2026-10-09 11:45:47', 'data_file': 'data/raw/BTCUSDT_5m_main.csv', 'data_shape': (709455, 112), 'train_size': 496521, 'val_size': 70931, 'test_size': 141864, 'accuracy': 0.9641276151807365, 'feature_count': 103, 'config': {'data': {'symbol': 'BTCUSDT', 'interval': '5m', 'start_date': '2020-01-01', 'end_date': None, 'lookback_days': 365}, 'label': {'threshold_small': 0.005, 'threshold_target': 0.02, 'lookforward_periods': 15, 'use_max_return': True}, 'feature': {'kdj_n': 9, 'kdj_m1': 3, 'kdj_m2': 3, 'ma_periods': [14, 30, 90], 'macd_fast': 12, 'macd_slow': 26, 'macd_signal': 9, 'stochrsi_period': 14, 'stochrsi_smooth_k': 3, 'stochrsi_smooth_d': 3}, 'model': {'type': 'lightgbm', 'params': {'objective': 'multiclass', 'num_class': 3, 'metric': 'multi_logloss', 'boosting_type': 'gbdt', 'num_leaves': 50, 'learning_rate': 0.03, 'feature_fraction': 0.8, 'bagging_fraction': 0.8, 'bagging_freq': 5, 'max_depth': 9, 'min_child_samples': 20, 'reg_alpha': 0.1, 'reg_lambda': 0.1, 'verbose': -1, 'random_state': 42}, 'num_boost_round': 2000, 'early_stopping_rounds': 50, 'train_ratio': 0.7, 'val_ratio': 0.1, 'test_ratio': 0.2}, 'dca_trading': {'initial_capital': 5000, 'fee_rate': 0.001, 'max_buy_times': 30, 'first_buy_amount': 100, 'add_position_amount': 150, 'prob_threshold': 0.8, 'min_price_drop': 0.03, 'allow_profit_buy': False, 'take_profit_pct': 0.02, 'sell_all_positions': True, 'max_position_ratio': 0.95, 'reserve_ratio': 0.05, 'max_drawdown_alert': -0.3}, 'backtest': {'start_date': None, 'end_date': None, 'days': None, 'save_trades': True, 'save_plot': True, 'plot_format': 'png'}, 'live_trading': {'enabled': True, 'test_mode': False, 'symbol': 'BTCUSDT', 'interval': '5m', 'update_interval': 60, 'data_refresh_interval': 300, 'model_path': 'data/models/trading_model.pkl', 'max_daily_trades': 999, 'min_order_amount': 50, 'enable_notifications': False, 'notification_type': 'console'}, 'logging': {'level': 'INFO', 'format': '[{time:YYYY-MM-DD HH:mm:ss}] {level} | {message}', 'data_download_log': 'logs/data_download.log', 'training_log': 'logs/training.log', 'backtest_log': 'logs/backtest_dca.log', 'trading_log': 'logs/trading_dca.log', 'rotation': '10 MB', 'retention': '3 days'}, 'paths': {'raw_data_dir': 'data/raw', 'processed_data_dir': 'data/processed', 'models_dir': 'data/models', 'logs_dir': 'logs', 'raw_data_template': '{symbol}_{interval}_{start_date}_{end_date}.csv', 'processed_data_template': '{symbol}_{interval}_processed.csv', 'model_template': '{symbol}_{interval}_model_{timestamp}.pkl'}}}
+2026-10-10 00:53:24 | INFO     | ✓ Model loaded
+2026-10-10 00:53:24 | INFO     | 
+============================================================
+2026-10-10 00:53:24 | INFO     | Demo Trading Started
+2026-10-10 00:53:24 | INFO     | ============================================================
+2026-10-10 00:53:24 | INFO     | Mode: Real-time WebSocket (Low Latency)
+2026-10-10 00:53:24 | INFO     | Press Ctrl+C to stop
+2026-10-10 00:53:24 | INFO     | ============================================================
+
+2026-10-10 00:53:24 | INFO     | Preloading 1000 historical klines...
+2026-10-10 00:53:24 | INFO     | ✓ Klines loaded from demo-api.binance.com
+2026-10-10 00:53:24 | INFO     | ✓ Preloaded 999 closed klines, buffer size: 999
+2026-10-10 00:53:24 | INFO     |   Range: 2026-10-06 13:35:00 -> 2026-10-10 00:45:00
+2026-10-10 00:53:24 | INFO     | Starting WebSocket...
+2026-10-10 00:53:24 | INFO     | WebSocket initialized: dogeusdt 5m
+2026-10-10 00:53:24 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 00:53:24 | INFO     | URL: wss://demo-stream.binance.com/ws/dogeusdt@kline_5m
+2026-10-10 00:53:24 | INFO     | WebSocket started
+2026-10-10 00:53:24 | INFO     | ✓ WebSocket started
+2026-10-10 00:53:24 | INFO     |   Listening to DOGEUSDT@kline_5m
+2026-10-10 00:53:24 | INFO     |   WebSocket: wss://demo-stream.binance.com/ws
+2026-10-10 00:53:25 | INFO     | WebSocket connected: dogeusdt@kline_5m
+2026-10-10 00:54:58 | INFO     | 
+============================================================
+2026-10-10 00:54:58 | INFO     | Kline Closed: 2026-10-10 00:50:00
+2026-10-10 00:54:58 | INFO     | OHLCV: 0.08 / 0.08 / 0.08 / 0.08 / 1281444.00
+2026-10-10 00:54:58 | INFO     | 开始计算技术指标特征...
+2026-10-10 00:54:58 | INFO     |   ✓ 基础价格特征
+2026-10-10 00:54:58 | INFO     |   ✓ KDJ指标
+2026-10-10 00:54:58 | INFO     |   ✓ 移动平均线
+2026-10-10 00:54:58 | INFO     |   ✓ MACD指标
+2026-10-10 00:54:58 | INFO     |   ✓ StochRSI指标
+2026-10-10 00:54:58 | INFO     |   ✓ 交叉组合特征
+2026-10-10 00:54:58 | INFO     |   ✓ 成交量特征
+2026-10-10 00:54:58 | INFO     | 特征计算完成！共 103 个特征
+2026-10-10 00:54:58 | INFO     | Prediction: Class 1 | Probs: [0.26858332 0.72332069 0.00809599]
+2026-10-10 00:54:58 | INFO     | ------------------------------------------------------------
+2026-10-10 00:54:58 | INFO     | Trading Status:
+2026-10-10 00:54:58 | INFO     |   Current Price: $0.08
+2026-10-10 00:54:58 | INFO     |   Position: 0.000000
+2026-10-10 00:54:58 | INFO     |   Avg Cost: $0.00
+2026-10-10 00:54:58 | INFO     |   Buy Times: 0/30
+2026-10-10 00:54:58 | INFO     | ✗ No buy signal
+2026-10-10 00:54:58 | INFO     | Kline closed: 2026-10-10 00:50:00 | O:0.08 H:0.08 L:0.08 C:0.08
+2026-10-10 00:58:41 | INFO     | 
+Received stop signal
+2026-10-10 00:58:41 | INFO     | Stopping trader...
+2026-10-10 00:58:41 | INFO     | Stopping WebSocket...
+2026-10-10 00:58:46 | INFO     | WebSocket stopped
+2026-10-10 00:58:46 | INFO     | ✓ Trader stopped
+2026-10-10 01:03:30 | INFO     | ============================================================
+2026-10-10 01:03:30 | INFO     | Binance Demo Trading - WebSocket Mode
+2026-10-10 01:03:30 | INFO     | ============================================================
+2026-10-10 01:03:30 | INFO     | Model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 01:03:30 | INFO     | Symbol: DOGEUSDT
+2026-10-10 01:03:30 | INFO     | Interval: 5m
+2026-10-10 01:03:30 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 01:03:30 | INFO     | Data: WebSocket (Real-time)
+2026-10-10 01:03:30 | INFO     | REST API: https://demo-api.binance.com/api
+2026-10-10 01:03:30 | INFO     | WebSocket Stream: wss://demo-stream.binance.com/ws
+2026-10-10 01:03:30 | INFO     | ============================================================
+2026-10-10 01:03:30 | INFO     | ============================================================
+2026-10-10 01:03:30 | INFO     | Binance Demo Trader Initialized
+2026-10-10 01:03:30 | INFO     | ============================================================
+2026-10-10 01:03:30 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 01:03:30 | INFO     | API Endpoint: https://demo-api.binance.com/api
+2026-10-10 01:03:30 | INFO     | WS Endpoint: wss://demo-stream.binance.com/ws
+2026-10-10 01:03:30 | INFO     | Symbol: DOGEUSDT
+2026-10-10 01:03:30 | INFO     | Interval: 5m
+2026-10-10 01:03:30 | INFO     | Max buy times: 30
+2026-10-10 01:03:30 | INFO     | Take profit: 2.0%
+2026-10-10 01:03:31 | INFO     | ✓ Demo Trading connection successful
+2026-10-10 01:03:31 | INFO     | ✓ Account retrieved
+2026-10-10 01:03:31 | INFO     | USDT Balance: 5,000.00
+2026-10-10 01:03:31 | INFO     | Initializing feature engineering...
+2026-10-10 01:03:31 | INFO     | ✓ Feature engineering initialized
+2026-10-10 01:03:31 | INFO     | Loading model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 01:03:31 | INFO     | 
+模型已加载: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 01:03:31 | INFO     | 模型元数据: {'train_date': '2026-10-09 11:45:47', 'data_file': 'data/raw/BTCUSDT_5m_main.csv', 'data_shape': (709455, 112), 'train_size': 496521, 'val_size': 70931, 'test_size': 141864, 'accuracy': 0.9641276151807365, 'feature_count': 103, 'config': {'data': {'symbol': 'BTCUSDT', 'interval': '5m', 'start_date': '2020-01-01', 'end_date': None, 'lookback_days': 365}, 'label': {'threshold_small': 0.005, 'threshold_target': 0.02, 'lookforward_periods': 15, 'use_max_return': True}, 'feature': {'kdj_n': 9, 'kdj_m1': 3, 'kdj_m2': 3, 'ma_periods': [14, 30, 90], 'macd_fast': 12, 'macd_slow': 26, 'macd_signal': 9, 'stochrsi_period': 14, 'stochrsi_smooth_k': 3, 'stochrsi_smooth_d': 3}, 'model': {'type': 'lightgbm', 'params': {'objective': 'multiclass', 'num_class': 3, 'metric': 'multi_logloss', 'boosting_type': 'gbdt', 'num_leaves': 50, 'learning_rate': 0.03, 'feature_fraction': 0.8, 'bagging_fraction': 0.8, 'bagging_freq': 5, 'max_depth': 9, 'min_child_samples': 20, 'reg_alpha': 0.1, 'reg_lambda': 0.1, 'verbose': -1, 'random_state': 42}, 'num_boost_round': 2000, 'early_stopping_rounds': 50, 'train_ratio': 0.7, 'val_ratio': 0.1, 'test_ratio': 0.2}, 'dca_trading': {'initial_capital': 5000, 'fee_rate': 0.001, 'max_buy_times': 30, 'first_buy_amount': 100, 'add_position_amount': 150, 'prob_threshold': 0.8, 'min_price_drop': 0.03, 'allow_profit_buy': False, 'take_profit_pct': 0.02, 'sell_all_positions': True, 'max_position_ratio': 0.95, 'reserve_ratio': 0.05, 'max_drawdown_alert': -0.3}, 'backtest': {'start_date': None, 'end_date': None, 'days': None, 'save_trades': True, 'save_plot': True, 'plot_format': 'png'}, 'live_trading': {'enabled': True, 'test_mode': False, 'symbol': 'BTCUSDT', 'interval': '5m', 'update_interval': 60, 'data_refresh_interval': 300, 'model_path': 'data/models/trading_model.pkl', 'max_daily_trades': 999, 'min_order_amount': 50, 'enable_notifications': False, 'notification_type': 'console'}, 'logging': {'level': 'INFO', 'format': '[{time:YYYY-MM-DD HH:mm:ss}] {level} | {message}', 'data_download_log': 'logs/data_download.log', 'training_log': 'logs/training.log', 'backtest_log': 'logs/backtest_dca.log', 'trading_log': 'logs/trading_dca.log', 'rotation': '10 MB', 'retention': '3 days'}, 'paths': {'raw_data_dir': 'data/raw', 'processed_data_dir': 'data/processed', 'models_dir': 'data/models', 'logs_dir': 'logs', 'raw_data_template': '{symbol}_{interval}_{start_date}_{end_date}.csv', 'processed_data_template': '{symbol}_{interval}_processed.csv', 'model_template': '{symbol}_{interval}_model_{timestamp}.pkl'}}}
+2026-10-10 01:03:31 | INFO     | ✓ Model loaded
+2026-10-10 01:03:31 | INFO     | 
+============================================================
+2026-10-10 01:03:31 | INFO     | Demo Trading Started
+2026-10-10 01:03:31 | INFO     | ============================================================
+2026-10-10 01:03:31 | INFO     | Mode: Real-time WebSocket (Low Latency)
+2026-10-10 01:03:31 | INFO     | Press Ctrl+C to stop
+2026-10-10 01:03:31 | INFO     | ============================================================
+
+2026-10-10 01:03:31 | INFO     | Preloading 1000 historical klines...
+2026-10-10 01:03:32 | INFO     | ✓ Klines loaded from demo-api.binance.com
+2026-10-10 01:03:32 | INFO     | ✓ Preloaded 999 closed klines, buffer size: 999
+2026-10-10 01:03:32 | INFO     |   Range: 2026-10-06 13:45:00 -> 2026-10-10 00:55:00
+2026-10-10 01:03:32 | INFO     | Starting WebSocket...
+2026-10-10 01:03:32 | INFO     | WebSocket initialized: dogeusdt 5m
+2026-10-10 01:03:32 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 01:03:32 | INFO     | URL: wss://demo-stream.binance.com/ws/dogeusdt@kline_5m
+2026-10-10 01:03:32 | INFO     | WebSocket started
+2026-10-10 01:03:32 | INFO     | ✓ WebSocket started
+2026-10-10 01:03:32 | INFO     |   Listening to DOGEUSDT@kline_5m
+2026-10-10 01:03:32 | INFO     |   WebSocket: wss://demo-stream.binance.com/ws
+2026-10-10 01:03:32 | INFO     | WebSocket connected: dogeusdt@kline_5m
+2026-10-10 01:04:58 | INFO     | 
+============================================================
+2026-10-10 01:04:58 | INFO     | Kline Closed: 2026-10-10 01:00:00
+2026-10-10 01:04:58 | INFO     | OHLCV: 0.08 / 0.09 / 0.08 / 0.08 / 498735.00
+2026-10-10 01:04:58 | INFO     | 开始计算技术指标特征...
+2026-10-10 01:04:58 | INFO     |   ✓ 基础价格特征
+2026-10-10 01:04:58 | INFO     |   ✓ KDJ指标
+2026-10-10 01:04:58 | INFO     |   ✓ 移动平均线
+2026-10-10 01:04:58 | INFO     |   ✓ MACD指标
+2026-10-10 01:04:58 | INFO     |   ✓ StochRSI指标
+2026-10-10 01:04:58 | INFO     |   ✓ 交叉组合特征
+2026-10-10 01:04:58 | INFO     |   ✓ 成交量特征
+2026-10-10 01:04:58 | INFO     | 特征计算完成！共 103 个特征
+2026-10-10 01:04:58 | INFO     | Prediction: Class 1 | Probs: [0.04702492 0.91508763 0.03788745]
+2026-10-10 01:04:58 | INFO     | ------------------------------------------------------------
+2026-10-10 01:04:58 | INFO     | Trading Status:
+2026-10-10 01:04:58 | INFO     |   Current Price: $0.08
+2026-10-10 01:04:58 | INFO     |   Position: 0.000000
+2026-10-10 01:04:58 | INFO     |   Avg Cost: $0.00
+2026-10-10 01:04:58 | INFO     |   Buy Times: 0/30
+2026-10-10 01:04:58 | INFO     | ✗ No buy signal
+2026-10-10 01:04:58 | INFO     | Kline closed: 2026-10-10 01:00:00 | O:0.08 H:0.09 L:0.08 C:0.08
+2026-10-10 01:09:58 | INFO     | 
+============================================================
+2026-10-10 01:09:58 | INFO     | Kline Closed: 2026-10-10 01:05:00
+2026-10-10 01:09:58 | INFO     | OHLCV: 0.08 / 0.08 / 0.08 / 0.08 / 483189.00
+2026-10-10 01:09:58 | INFO     | 开始计算技术指标特征...
+2026-10-10 01:09:58 | INFO     |   ✓ 基础价格特征
+2026-10-10 01:09:58 | INFO     |   ✓ KDJ指标
+2026-10-10 01:09:58 | INFO     |   ✓ 移动平均线
+2026-10-10 01:09:58 | INFO     |   ✓ MACD指标
+2026-10-10 01:09:58 | INFO     |   ✓ StochRSI指标
+2026-10-10 01:09:58 | INFO     |   ✓ 交叉组合特征
+2026-10-10 01:09:58 | INFO     |   ✓ 成交量特征
+2026-10-10 01:09:58 | INFO     | 特征计算完成！共 103 个特征
+2026-10-10 01:09:58 | INFO     | Prediction: Class 1 | Probs: [0.07799698 0.91532766 0.00667536]
+2026-10-10 01:09:58 | INFO     | ------------------------------------------------------------
+2026-10-10 01:09:58 | INFO     | Trading Status:
+2026-10-10 01:09:58 | INFO     |   Current Price: $0.08
+2026-10-10 01:09:58 | INFO     |   Position: 0.000000
+2026-10-10 01:09:58 | INFO     |   Avg Cost: $0.00
+2026-10-10 01:09:58 | INFO     |   Buy Times: 0/30
+2026-10-10 01:09:58 | INFO     | ✗ No buy signal
+2026-10-10 01:09:58 | INFO     | Kline closed: 2026-10-10 01:05:00 | O:0.08 H:0.08 L:0.08 C:0.08
+2026-10-10 01:14:58 | INFO     | 
+============================================================
+2026-10-10 01:14:58 | INFO     | Kline Closed: 2026-10-10 01:10:00
+2026-10-10 01:14:58 | INFO     | OHLCV: 0.08 / 0.08 / 0.08 / 0.08 / 357935.00
+2026-10-10 01:14:58 | INFO     | 开始计算技术指标特征...
+2026-10-10 01:14:58 | INFO     |   ✓ 基础价格特征
+2026-10-10 01:14:58 | INFO     |   ✓ KDJ指标
+2026-10-10 01:14:58 | INFO     |   ✓ 移动平均线
+2026-10-10 01:14:58 | INFO     |   ✓ MACD指标
+2026-10-10 01:14:58 | INFO     |   ✓ StochRSI指标
+2026-10-10 01:14:58 | INFO     |   ✓ 交叉组合特征
+2026-10-10 01:14:58 | INFO     |   ✓ 成交量特征
+2026-10-10 01:14:58 | INFO     | 特征计算完成！共 103 个特征
+2026-10-10 01:14:58 | INFO     | Prediction: Class 1 | Probs: [7.93667969e-04 9.98367863e-01 8.38468670e-04]
+2026-10-10 01:14:58 | INFO     | ------------------------------------------------------------
+2026-10-10 01:14:58 | INFO     | Trading Status:
+2026-10-10 01:14:58 | INFO     |   Current Price: $0.08
+2026-10-10 01:14:58 | INFO     |   Position: 0.000000
+2026-10-10 01:14:58 | INFO     |   Avg Cost: $0.00
+2026-10-10 01:14:58 | INFO     |   Buy Times: 0/30
+2026-10-10 01:14:58 | INFO     | ✗ No buy signal
+2026-10-10 01:14:58 | INFO     | Kline closed: 2026-10-10 01:10:00 | O:0.08 H:0.08 L:0.08 C:0.08
+2026-10-10 01:19:58 | INFO     | 
+============================================================
+2026-10-10 01:19:58 | INFO     | Kline Closed: 2026-10-10 01:15:00
+2026-10-10 01:19:58 | INFO     | OHLCV: 0.08 / 0.08 / 0.08 / 0.08 / 961705.00
+2026-10-10 01:19:58 | INFO     | 开始计算技术指标特征...
+2026-10-10 01:19:58 | INFO     |   ✓ 基础价格特征
+2026-10-10 01:19:58 | INFO     |   ✓ KDJ指标
+2026-10-10 01:19:58 | INFO     |   ✓ 移动平均线
+2026-10-10 01:19:58 | INFO     |   ✓ MACD指标
+2026-10-10 01:19:58 | INFO     |   ✓ StochRSI指标
+2026-10-10 01:19:58 | INFO     |   ✓ 交叉组合特征
+2026-10-10 01:19:58 | INFO     |   ✓ 成交量特征
+2026-10-10 01:19:58 | INFO     | 特征计算完成！共 103 个特征
+2026-10-10 01:19:58 | INFO     | Prediction: Class 1 | Probs: [0.0213642  0.97621339 0.00242242]
+2026-10-10 01:19:58 | INFO     | ------------------------------------------------------------
+2026-10-10 01:19:58 | INFO     | Trading Status:
+2026-10-10 01:19:58 | INFO     |   Current Price: $0.08
+2026-10-10 01:19:58 | INFO     |   Position: 0.000000
+2026-10-10 01:19:58 | INFO     |   Avg Cost: $0.00
+2026-10-10 01:19:58 | INFO     |   Buy Times: 0/30
+2026-10-10 01:19:58 | INFO     | ✗ No buy signal
+2026-10-10 01:19:58 | INFO     | Kline closed: 2026-10-10 01:15:00 | O:0.08 H:0.08 L:0.08 C:0.08
+2026-10-10 01:24:58 | INFO     | 
+============================================================
+2026-10-10 01:24:58 | INFO     | Kline Closed: 2026-10-10 01:20:00
+2026-10-10 01:24:58 | INFO     | OHLCV: 0.08 / 0.08 / 0.08 / 0.08 / 3150759.00
+2026-10-10 01:24:58 | INFO     | 开始计算技术指标特征...
+2026-10-10 01:24:58 | INFO     |   ✓ 基础价格特征
+2026-10-10 01:24:58 | INFO     |   ✓ KDJ指标
+2026-10-10 01:24:58 | INFO     |   ✓ 移动平均线
+2026-10-10 01:24:58 | INFO     |   ✓ MACD指标
+2026-10-10 01:24:58 | INFO     |   ✓ StochRSI指标
+2026-10-10 01:24:58 | INFO     |   ✓ 交叉组合特征
+2026-10-10 01:24:58 | INFO     |   ✓ 成交量特征
+2026-10-10 01:24:58 | INFO     | 特征计算完成！共 103 个特征
+2026-10-10 01:24:58 | INFO     | Prediction: Class 1 | Probs: [0.01025331 0.98604222 0.00370446]
+2026-10-10 01:24:58 | INFO     | ------------------------------------------------------------
+2026-10-10 01:24:58 | INFO     | Trading Status:
+2026-10-10 01:24:58 | INFO     |   Current Price: $0.08
+2026-10-10 01:24:58 | INFO     |   Position: 0.000000
+2026-10-10 01:24:58 | INFO     |   Avg Cost: $0.00
+2026-10-10 01:24:58 | INFO     |   Buy Times: 0/30
+2026-10-10 01:24:58 | INFO     | ✗ No buy signal
+2026-10-10 01:24:58 | INFO     | Kline closed: 2026-10-10 01:20:00 | O:0.08 H:0.08 L:0.08 C:0.08
+2026-10-10 01:29:13 | INFO     | 
+Received stop signal
+2026-10-10 01:29:13 | INFO     | Stopping trader...
+2026-10-10 01:29:13 | INFO     | Stopping WebSocket...
+2026-10-10 01:29:15 | WARNING  | WebSocket closed: 1000 - None
+2026-10-10 01:29:15 | INFO     | WebSocket stopped
+2026-10-10 01:29:15 | INFO     | ✓ Trader stopped
+2026-10-10 01:32:18 | INFO     | ============================================================
+2026-10-10 01:32:18 | INFO     | Binance Demo Trading - WebSocket Mode
+2026-10-10 01:32:18 | INFO     | ============================================================
+2026-10-10 01:32:18 | INFO     | Model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 01:32:18 | INFO     | Symbol: DOGEUSDT
+2026-10-10 01:32:18 | INFO     | Interval: 5m
+2026-10-10 01:32:18 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 01:32:18 | INFO     | Data: WebSocket (Real-time)
+2026-10-10 01:32:18 | INFO     | REST API: https://demo-api.binance.com/api
+2026-10-10 01:32:18 | INFO     | WebSocket Stream: wss://demo-stream.binance.com/ws
+2026-10-10 01:32:18 | INFO     | ============================================================
+2026-10-10 01:32:19 | INFO     | ============================================================
+2026-10-10 01:32:19 | INFO     | Binance Demo Trader Initialized
+2026-10-10 01:32:19 | INFO     | ============================================================
+2026-10-10 01:32:19 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 01:32:19 | INFO     | API Endpoint: https://demo-api.binance.com/api
+2026-10-10 01:32:19 | INFO     | WS Endpoint: wss://demo-stream.binance.com/ws
+2026-10-10 01:32:19 | INFO     | Symbol: DOGEUSDT
+2026-10-10 01:32:19 | INFO     | Interval: 5m
+2026-10-10 01:32:19 | INFO     | Max buy times: 30
+2026-10-10 01:32:19 | INFO     | Take profit: 2.0%
+2026-10-10 01:32:20 | INFO     | ✓ Demo Trading connection successful
+2026-10-10 01:32:20 | INFO     | ✓ Account retrieved
+2026-10-10 01:32:20 | INFO     | USDT Balance: 5,000
+2026-10-10 01:32:20 | INFO     | Initializing feature engineering...
+2026-10-10 01:32:20 | INFO     | ✓ Feature engineering initialized
+2026-10-10 01:32:20 | INFO     | Loading model: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 01:32:20 | INFO     | 
+模型已加载: data/models/BTCUSDT_5m_model_20261009_114547.pkl
+2026-10-10 01:32:20 | INFO     | 模型元数据: {'train_date': '2026-10-09 11:45:47', 'data_file': 'data/raw/BTCUSDT_5m_main.csv', 'data_shape': (709455, 112), 'train_size': 496521, 'val_size': 70931, 'test_size': 141864, 'accuracy': 0.9641276151807365, 'feature_count': 103, 'config': {'data': {'symbol': 'BTCUSDT', 'interval': '5m', 'start_date': '2020-01-01', 'end_date': None, 'lookback_days': 365}, 'label': {'threshold_small': 0.005, 'threshold_target': 0.02, 'lookforward_periods': 15, 'use_max_return': True}, 'feature': {'kdj_n': 9, 'kdj_m1': 3, 'kdj_m2': 3, 'ma_periods': [14, 30, 90], 'macd_fast': 12, 'macd_slow': 26, 'macd_signal': 9, 'stochrsi_period': 14, 'stochrsi_smooth_k': 3, 'stochrsi_smooth_d': 3}, 'model': {'type': 'lightgbm', 'params': {'objective': 'multiclass', 'num_class': 3, 'metric': 'multi_logloss', 'boosting_type': 'gbdt', 'num_leaves': 50, 'learning_rate': 0.03, 'feature_fraction': 0.8, 'bagging_fraction': 0.8, 'bagging_freq': 5, 'max_depth': 9, 'min_child_samples': 20, 'reg_alpha': 0.1, 'reg_lambda': 0.1, 'verbose': -1, 'random_state': 42}, 'num_boost_round': 2000, 'early_stopping_rounds': 50, 'train_ratio': 0.7, 'val_ratio': 0.1, 'test_ratio': 0.2}, 'dca_trading': {'initial_capital': 5000, 'fee_rate': 0.001, 'max_buy_times': 30, 'first_buy_amount': 100, 'add_position_amount': 150, 'prob_threshold': 0.8, 'min_price_drop': 0.03, 'allow_profit_buy': False, 'take_profit_pct': 0.02, 'sell_all_positions': True, 'max_position_ratio': 0.95, 'reserve_ratio': 0.05, 'max_drawdown_alert': -0.3}, 'backtest': {'start_date': None, 'end_date': None, 'days': None, 'save_trades': True, 'save_plot': True, 'plot_format': 'png'}, 'live_trading': {'enabled': True, 'test_mode': False, 'symbol': 'BTCUSDT', 'interval': '5m', 'update_interval': 60, 'data_refresh_interval': 300, 'model_path': 'data/models/trading_model.pkl', 'max_daily_trades': 999, 'min_order_amount': 50, 'enable_notifications': False, 'notification_type': 'console'}, 'logging': {'level': 'INFO', 'format': '[{time:YYYY-MM-DD HH:mm:ss}] {level} | {message}', 'data_download_log': 'logs/data_download.log', 'training_log': 'logs/training.log', 'backtest_log': 'logs/backtest_dca.log', 'trading_log': 'logs/trading_dca.log', 'rotation': '10 MB', 'retention': '3 days'}, 'paths': {'raw_data_dir': 'data/raw', 'processed_data_dir': 'data/processed', 'models_dir': 'data/models', 'logs_dir': 'logs', 'raw_data_template': '{symbol}_{interval}_{start_date}_{end_date}.csv', 'processed_data_template': '{symbol}_{interval}_processed.csv', 'model_template': '{symbol}_{interval}_model_{timestamp}.pkl'}}}
+2026-10-10 01:32:20 | INFO     | ✓ Model loaded
+2026-10-10 01:32:20 | INFO     | 
+============================================================
+2026-10-10 01:32:20 | INFO     | Demo Trading Started
+2026-10-10 01:32:20 | INFO     | ============================================================
+2026-10-10 01:32:20 | INFO     | Mode: Real-time WebSocket (Low Latency)
+2026-10-10 01:32:20 | INFO     | Press Ctrl+C to stop
+2026-10-10 01:32:20 | INFO     | ============================================================
+
+2026-10-10 01:32:20 | INFO     | Preloading 1000 historical klines...
+2026-10-10 01:32:21 | INFO     | ✓ Klines loaded from demo-api.binance.com
+2026-10-10 01:32:21 | INFO     | ✓ Preloaded 999 closed klines, buffer size: 999
+2026-10-10 01:32:21 | INFO     |   Range: 2026-10-06 14:15:00 -> 2026-10-10 01:25:00
+2026-10-10 01:32:21 | INFO     |   Last close: 0.08477 | REST ticker DOGEUSDT: 0.08482
+2026-10-10 01:32:21 | INFO     | Starting WebSocket...
+2026-10-10 01:32:21 | INFO     | WebSocket initialized: dogeusdt 5m
+2026-10-10 01:32:21 | INFO     | Mode: Demo Trading (Spot)
+2026-10-10 01:32:21 | INFO     | URL: wss://demo-stream.binance.com/ws/dogeusdt@kline_5m
+2026-10-10 01:32:21 | INFO     | WebSocket started
+2026-10-10 01:32:21 | INFO     | ✓ WebSocket started
+2026-10-10 01:32:21 | INFO     |   Listening to DOGEUSDT@kline_5m
+2026-10-10 01:32:21 | INFO     |   WebSocket: wss://demo-stream.binance.com/ws
+2026-10-10 01:32:21 | INFO     | WebSocket connected: dogeusdt@kline_5m
+2026-10-10 01:34:58 | INFO     | 
+============================================================
+2026-10-10 01:34:58 | INFO     | Kline Closed: DOGEUSDT 2026-10-10 01:30:00
+2026-10-10 01:34:58 | INFO     | OHLCV: 0.08477 / 0.08485 / 0.08464 / 0.08485 / 2020817.0000
+2026-10-10 01:34:58 | INFO     | 开始计算技术指标特征...
+2026-10-10 01:34:58 | INFO     |   ✓ 基础价格特征
+2026-10-10 01:34:58 | INFO     |   ✓ KDJ指标
+2026-10-10 01:34:58 | INFO     |   ✓ 移动平均线
+2026-10-10 01:34:58 | INFO     |   ✓ MACD指标
+2026-10-10 01:34:58 | INFO     |   ✓ StochRSI指标
+2026-10-10 01:34:58 | INFO     |   ✓ 交叉组合特征
+2026-10-10 01:34:58 | INFO     |   ✓ 成交量特征
+2026-10-10 01:34:58 | INFO     | 特征计算完成！共 103 个特征
+2026-10-10 01:34:58 | INFO     | Prediction: Class 1 | Probs: [0.24854371 0.74841214 0.00304415]
+2026-10-10 01:34:58 | INFO     | ------------------------------------------------------------
+2026-10-10 01:34:58 | INFO     | Trading Status:
+2026-10-10 01:34:58 | INFO     |   Current Price: $0.08485
+2026-10-10 01:34:58 | INFO     |   Position: 0.000000
+2026-10-10 01:34:58 | INFO     |   Avg Cost: $0
+2026-10-10 01:34:58 | INFO     |   Buy Times: 0/30
+2026-10-10 01:34:58 | INFO     | ✗ No buy signal
+2026-10-10 01:34:58 | INFO     | Kline closed: DOGEUSDT 2026-10-10 01:30:00 | O:0.08477 H:0.08485 L:0.08464 C:0.08485

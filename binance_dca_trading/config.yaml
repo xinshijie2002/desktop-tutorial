@@ -1,0 +1,154 @@
+# 币安现货DCA量化交易系统配置文件
+
+# 数据配置
+data:
+  symbol: BTCUSDT              
+  interval: 5m               
+  start_date: "2020-01-01"    
+  end_date: null      
+  lookback_days: 365          
+
+# 标签生成配置
+label:
+  threshold_small: 0.005       
+  threshold_target: 0.02      
+  lookforward_periods: 15      
+  use_max_return: true        
+
+# 特征工程配置
+feature:
+  # KDJ参数
+  kdj_n: 9
+  kdj_m1: 3
+  kdj_m2: 3
+  
+  # 移动平均线参数
+  ma_periods: [14, 30, 90]
+  
+  # MACD参数
+  macd_fast: 12
+  macd_slow: 26
+  macd_signal: 9
+  
+  # StochRSI参数
+  stochrsi_period: 14
+  stochrsi_smooth_k: 3
+  stochrsi_smooth_d: 3
+
+# 模型配置
+model:
+  type: lightgbm             
+  
+  # LightGBM参数
+  params:
+    objective: multiclass
+    num_class: 3
+    metric: multi_logloss
+    boosting_type: gbdt
+    num_leaves: 50
+    learning_rate: 0.03
+    feature_fraction: 0.8
+    bagging_fraction: 0.8
+    bagging_freq: 5
+    max_depth: 9
+    min_child_samples: 20
+    reg_alpha: 0.1
+    reg_lambda: 0.1
+    verbose: -1
+    random_state: 42
+  
+  # 训练参数
+  num_boost_round: 2000
+  early_stopping_rounds: 50
+  
+  # 数据集分割
+  train_ratio: 0.7            
+  val_ratio: 0.1            
+  test_ratio: 0.2          
+
+# DCA交易策略配置
+dca_trading:
+  # 初始资金
+  initial_capital: 5000     
+  fee_rate: 0.001           
+  
+  # 买入策略
+  max_buy_times: 30             
+  first_buy_amount: 100      
+  add_position_amount: 150   
+  prob_threshold: 0.8        
+  
+  # 加仓条件
+  min_price_drop: 0.03         
+  allow_profit_buy: false    
+  
+  # 卖出策略
+  take_profit_pct: 0.02      
+  sell_all_positions: true     
+  
+  # 风险控制
+  max_position_ratio: 0.95     
+  reserve_ratio: 0.05          
+  max_drawdown_alert: -0.30   
+
+# 回测配置
+backtest:
+  start_date: null           
+  end_date: null             
+  days: null                  
+  
+  # 回测报告
+  save_trades: true        
+  save_plot: true             
+  plot_format: png           
+
+# 实盘交易配置
+live_trading:
+  enabled: true              
+  test_mode: false             
+  
+  # 交易对设置
+  symbol: DOGEUSDT          
+  interval: 5m            
+  
+  # 更新频率
+  update_interval: 60         
+  data_refresh_interval: 300  
+  
+  # 模型设置
+  model_path: data/models/BTCUSDT_5m_model_20261009_114547.pkl 
+  
+  # 安全设置
+  max_daily_trades: 999         
+  min_order_amount: 50      
+  
+  # 通知设置（可选）
+  enable_notifications: false  
+  notification_type: console  
+
+# 日志配置
+logging:
+  level: INFO                
+  format: "[{time:YYYY-MM-DD HH:mm:ss}] {level} | {message}"
+  
+  # 日志文件
+  data_download_log: logs/data_download.log
+  training_log: logs/training.log
+  backtest_log: logs/backtest_dca.log
+  trading_log: logs/trading_dca.log
+  
+  # 日志轮转
+  rotation: 10 MB            
+  retention: 3 days        
+
+# 数据路径配置
+paths:
+  raw_data_dir: data/raw
+  processed_data_dir: data/processed
+  models_dir: data/models
+  logs_dir: logs
+  
+  # 文件命名模板
+  raw_data_template: "{symbol}_{interval}_{start_date}_{end_date}.csv"
+  processed_data_template: "{symbol}_{interval}_processed.csv"
+  model_template: "{symbol}_{interval}_model_{timestamp}.pkl"

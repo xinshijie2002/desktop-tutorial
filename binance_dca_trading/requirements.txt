@@ -1,0 +1,41 @@
+# 核心依赖
+pandas
+numpy
+python-dateutil
+
+# 币安API
+python-binance
+
+# 机器学习
+scikit-learn
+lightgbm
+joblib
+
+# 数据可视化
+matplotlib
+seaborn
+plotly
+
+# 配置管理
+pyyaml
+python-dotenv
+
+# 日志
+loguru
+
+# 工具
+tqdm
+requests
+
+# 可选：Jupyter支持
+jupyter
+ipykernel
+
+websocket-client
+ta
+
+pytest
+pytest-cov
+black
+flake8
+ipython
